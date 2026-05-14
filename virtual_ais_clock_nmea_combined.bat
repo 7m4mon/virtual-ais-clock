@@ -1,0 +1,1 @@
+python virtual_ais_clock_nmea_combined.py --port COM101 --baud 38400 --lat 35.0000 --lon 139.4000
